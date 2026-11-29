@@ -1,4 +1,0 @@
-﻿smbus2
-pyserial
-opencv-python
-numpy
