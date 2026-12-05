@@ -1,0 +1,307 @@
+{"kind":"deck","id":"pr/0wyvyg","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"","type":"master","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2026/11/27"},{"name":"footer","type":"footer","textPreview":"OfficePLUS"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"标题幻灯片","placeholders":[{"name":"subtitle","type":"subtitle"},{"name":"title","type":"title"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"节标题","placeholders":[{"name":"title","type":"title","textPreview":"单击此处添加幻灯片章节标题"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式"},{"name":"dateTime","type":"dateTime","textPreview":"2026/11/27"},{"name":"footer","type":"footer","textPreview":"OfficePLUS"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout3.xml","name":"标题和内容","type":"obj","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"2","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2026/11/27"},{"name":"footer","type":"footer","textPreview":"OfficePLUS"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout4.xml","name":"仅标题","type":"titleOnly","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"dateTime","type":"dateTime","textPreview":"2026/11/27"},{"name":"footer","type":"footer","textPreview":"OfficePLUS"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout5.xml","name":"空白","type":"blank"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout6.xml","name":"末尾幻灯片","placeholders":[{"name":"title","type":"title","textPreview":"结束语"},{"name":"body","type":"body","textPreview":"公司或署名"},{"name":"body","type":"body","textPreview":"版权信息或网址"}]}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster2.xml","name":"","type":"master","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2026/11/27"},{"name":"footer","type":"footer","textPreview":"OfficePLUS"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout7.xml","name":"标题幻灯片","placeholders":[{"name":"subtitle","type":"subtitle"},{"name":"title","type":"title"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout8.xml","name":"节标题","placeholders":[{"name":"title","type":"title","textPreview":"单击此处添加幻灯片章节标题"},{"name":"body","type":"body","textPreview":"单击此处编辑母版文本样式"},{"name":"dateTime","type":"dateTime","textPreview":"2026/11/27"},{"name":"footer","type":"footer","textPreview":"OfficePLUS"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout9.xml","name":"标题和内容","type":"obj","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"2","textPreview":"单击此处编辑母版文本样式 | 第二级 | 第三级 | 第四级 | 第五级"},{"name":"dateTime","type":"dateTime","textPreview":"2026/11/27"},{"name":"footer","type":"footer","textPreview":"OfficePLUS"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout10.xml","name":"仅标题","type":"titleOnly","placeholders":[{"name":"title","type":"title","textPreview":"单击此处编辑母版标题样式"},{"name":"dateTime","type":"dateTime","textPreview":"2026/11/27"},{"name":"footer","type":"footer","textPreview":"OfficePLUS"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout11.xml","name":"空白","type":"blank"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout12.xml","name":"末尾幻灯片","placeholders":[{"name":"title","type":"title","textPreview":"结束语"},{"name":"body","type":"body","textPreview":"公司或署名"},{"name":"body","type":"body","textPreview":"版权信息或网址"}]}
+{"kind":"slide","id":"sl/y90nupkv","slide":1,"title":"外部PPS粗对齐与闭环细调","textShapes":20}
+{"kind":"textbox","id":"sh/vyp0je1s","slide":1,"name":"标题 1","placeholder":"title","text":"外部PPS粗对齐与闭环细调","textPreview":"外部PPS粗对齐与闭环细调","textChars":13,"textLines":1,"bbox":[0,0,0,0]}
+{"kind":"textbox","id":"sh/547294r6","slide":1,"name":"灯片编号占位符 4","placeholder":"slideNumber","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[0,0,0,0]}
+{"kind":"textbox","id":"sh/k3yl0zql","slide":1,"name":"s7-subtitle","text":"首次边沿重建共同零点，后续由DAC1220调节OCXO频率","textPreview":"首次边沿重建共同零点，后续由DAC1220调节OCXO频率","textChars":29,"textLines":1,"bbox":[84,130,1120,34]}
+{"kind":"shape","id":"sh/7qp4be9c","slide":1,"name":"s7-capture","bbox":[70,220,185,130]}
+{"kind":"textbox","id":"sh/65g3298r","slide":1,"name":"s7-capture-title","text":"① TIM2_CH4捕获","textPreview":"① TIM2_CH4捕获","textChars":12,"textLines":1,"bbox":[78,232,169,34]}
+{"kind":"textbox","id":"sh/ts7md4r2","slide":1,"name":"s7-capture-body","text":"PA3上升沿\nIRQ入口优先处理","textPreview":"PA3上升沿 | IRQ入口优先处理","textChars":16,"textLines":2,"bbox":[78,269,169,73]}
+{"kind":"shape","id":"sh/sryl4zqx","slide":1,"name":"s7-reset","bbox":[295,220,195,130]}
+{"kind":"textbox","id":"sh/fu94fe98","slide":1,"name":"s7-reset-title","text":"② UG粗对齐","textPreview":"② UG粗对齐","textChars":7,"textLines":1,"bbox":[303,232,179,34]}
+{"kind":"textbox","id":"sh/utg3698n","slide":1,"name":"s7-reset-body","text":"清零TIM2\nTRGO复位全部从定时器","textPreview":"清零TIM2 | TRGO复位全部从定时器","textChars":19,"textLines":2,"bbox":[303,269,179,73]}
+{"kind":"shape","id":"sh/wn6dc7eh","slide":1,"name":"s7-advance","bbox":[530,220,195,130]}
+{"kind":"textbox","id":"sh/hofulsf2","slide":1,"name":"s7-advance-title","text":"③ 延迟预补偿","textPreview":"③ 延迟预补偿","textChars":7,"textLines":1,"bbox":[538,232,179,34]}
+{"kind":"textbox","id":"sh/ul4vaxgb","slide":1,"name":"s7-advance-body","text":"测量UG前后耗时\n写入TIM2 CNT","textPreview":"测量UG前后耗时 | 写入TIM2 CNT","textChars":19,"textLines":2,"bbox":[538,269,179,73]}
+{"kind":"shape","id":"sh/vmdcj2xw","slide":1,"name":"s7-pi","bbox":[765,220,195,130]}
+{"kind":"textbox","id":"sh/4r6dg7et","slide":1,"name":"s7-pi-title","text":"④ PI频率细调","textPreview":"④ PI频率细调","textChars":8,"textLines":1,"bbox":[773,232,179,34]}
+{"kind":"textbox","id":"sh/5sfepcfe","slide":1,"name":"s7-pi-body","text":"条件积分抗饱和\n限幅、步进与状态机","textPreview":"条件积分抗饱和 | 限幅、步进与状态机","textChars":17,"textLines":2,"bbox":[773,269,179,73]}
+{"kind":"shape","id":"sh/ipovexwn","slide":1,"name":"s7-plant","bbox":[1000,220,175,130]}
+{"kind":"textbox","id":"sh/3qxwn2x8","slide":1,"name":"s7-plant-title","text":"DAC + OCXO","textPreview":"DAC + OCXO","textChars":10,"textLines":1,"bbox":[1008,232,159,34]}
+{"kind":"textbox","id":"sh/sfqdkrep","slide":1,"name":"s7-plant-body","text":"读回校验\n微调10 MHz","textPreview":"读回校验 | 微调10 MHz","textChars":13,"textLines":2,"bbox":[1008,269,159,73]}
+{"kind":"shape","id":"sh/8ra1oze9","slide":1,"name":"直接箭头连接符 48","bbox":[255,285,40,0]}
+{"kind":"shape","id":"sh/ts32h4vu","slide":1,"name":"直接箭头连接符 49","bbox":[490,285,40,0]}
+{"kind":"shape","id":"sh/ylsjipw7","slide":1,"name":"直接箭头连接符 50","bbox":[725,285,40,0]}
+{"kind":"shape","id":"sh/jm1kbuds","slide":1,"name":"直接箭头连接符 51","bbox":[960,285,40,0]}
+{"kind":"shape","id":"sh/kna1kzed","slide":1,"name":"连接符: 肘形 52","bbox":[963.26,349,159.18,76]}
+{"kind":"textbox","id":"sh/90ve1w7q","slide":1,"name":"s7-fb-label","text":"下一秒继续测量剩余相位误差","textPreview":"下一秒继续测量剩余相位误差","textChars":13,"textLines":1,"bbox":[795,435,330,28]}
+{"kind":"textbox","id":"sh/ozmd8r65","slide":1,"name":"s7-progress-h","text":"实板进展","textPreview":"实板进展","textChars":4,"textLines":1,"bbox":[84,445,250,36]}
+{"kind":"textbox","id":"sh/nydczmpk","slide":1,"name":"s7-progress","text":"粗对齐前：约 135.8 ms\n第一版粗对齐后：−283 / −284 tick（约 −1.01 µs）\n锁定门限：±280 tick，仍超出 3–4 tick","textPreview":"粗对齐前：约 135.8 ms | 第一版粗对齐后：−283 / −284 tick（约 −1.01 µs） | 锁定门限：±280 tick，仍超出 3–4 tick","textChars":80,"textLines":3,"bbox":[84,486,520,98]}
+{"kind":"textbox","id":"sh/mx4v6hoz","slide":1,"name":"s7-code-h","text":"当前代码改进","textPreview":"当前代码改进","textChars":6,"textLines":1,"bbox":[655,445,250,36]}
+{"kind":"textbox","id":"sh/p4bu5s76","slide":1,"name":"s7-code","text":"phase_advance = UG前延迟 + UG后延迟\n写入CNT，消除约283 tick固定入口偏差\n积分饱和时停止同向累积，保留反向回退","textPreview":"phase_advance = UG前延迟 + UG后延迟 | 写入CNT，消除约283 tick固定入口偏差 | 积分饱和时停止同向累积，保留反向回退","textChars":72,"textLines":3,"bbox":[655,486,510,98]}
+{"kind":"textbox","id":"sh/432dwn6l","slide":1,"name":"s7-debug","text":"PPS ... align=1 adv=... err_ticks=... sync=ACQUIRE ... aw=...","textPreview":"PPS ... align=1 adv=... err_ticks=... sync=ACQUIRE ... aw=...","textChars":61,"textLines":1,"bbox":[84,604,760,38]}
+{"kind":"textbox","id":"sh/uxgjq907","slide":1,"name":"s7-pending","text":"后续锁相测试结果见下页","textPreview":"后续锁相测试结果见下页","textChars":11,"textLines":1,"bbox":[860,602,350,42]}
+{"kind":"shape","id":"sh/3ahk3u54","slide":1,"name":"连接符: 肘形 33","bbox":[792.44,349,187.56,76]}
+{"kind":"shape","id":"sh/298ju94j","slide":1,"name":"连接符: 肘形 37","bbox":[377.15,347.89,509.07,77.11]}
+{"kind":"notes","id":"nt/y90nupkv","slide":1,"text":"依据当前 Core/Src/pps.c、Core/Src/stm32h7xx_it.c、Core/Src/pps_synchronize.c、Core/Inc/pps_synchronize.h 与 Core/Src/main.c。首次PPS由TIM2 IRQ入口执行UG粗对齐，phase_advance补偿中断入口及UG前后延迟。实板日志只验证到第一版粗对齐后的约-1.01 us；自动补偿版本尚无新日志，因此本页不宣称已进入LOCKED。"}
+{"kind":"slide","id":"sl/hwbqtkby","slide":2,"title":"锁相结果：2小时连续锁定","textShapes":10}
+{"kind":"textbox","id":"sh/wjy9sry9","slide":2,"name":"标题 1","placeholder":"title","text":"锁相结果：2小时连续锁定","textPreview":"锁相结果：2小时连续锁定","textChars":12,"textLines":1,"bbox":[0,0,0,0]}
+{"kind":"textbox","id":"sh/9072xkry","slide":2,"name":"灯片编号占位符 4","placeholder":"slideNumber","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[0,0,0,0]}
+{"kind":"textbox","id":"sh/b29kza94","slide":2,"name":"s10-p-title","text":"相位误差（μs）","textPreview":"相位误差（μs）","textChars":8,"textLines":1,"bbox":[84,183,700,31]}
+{"kind":"textbox","id":"sh/x4r21kru","slide":2,"name":"s10-d-title","text":"DAC码值","textPreview":"DAC码值","textChars":5,"textLines":1,"bbox":[84,423,700,31]}
+{"kind":"textbox","id":"sh/r65knqtk","slide":2,"name":"s10-stat1","text":"7201 / 7201","textPreview":"7201 / 7201","textChars":11,"textLines":1,"bbox":[875,201,340,58]}
+{"kind":"textbox","id":"sh/q5wjelsz","slide":2,"name":"s10-stat1b","text":"有效样本全部为LOCKED","textPreview":"有效样本全部为LOCKED","textChars":13,"textLines":1,"bbox":[875,261,340,35]}
+{"kind":"textbox","id":"sh/ove9o7yd","slide":2,"name":"s10-stat2","text":"最大绝对误差 0.900 μs","textPreview":"最大绝对误差 0.900 μs","textChars":15,"textLines":1,"bbox":[875,331,340,64]}
+{"kind":"textbox","id":"sh/9wnqhczy","slide":2,"name":"s10-stat3","text":"DAC累计调整 +231 code\n平均约31秒更新一次","textPreview":"DAC累计调整 +231 code | 平均约31秒更新一次","textChars":28,"textLines":2,"bbox":[875,416,340,78]}
+{"kind":"textbox","id":"sh/mtwrmxg7","slide":2,"name":"s10-stat4","text":"无效捕获、溢捕获、\nDAC失败记录均为0","textPreview":"无效捕获、溢捕获、 | DAC失败记录均为0","textChars":20,"textLines":2,"bbox":[875,527,340,72]}
+{"kind":"textbox","id":"sh/nu58f2hs","slide":2,"name":"s10-foot","text":"曲线每30个样本取一点并保留末点，统计采用全部样本。相位来自板上捕获测量。","textPreview":"曲线每30个样本取一点并保留末点，统计采用全部样本。相位来自板上捕获测量。","textChars":37,"textLines":1,"bbox":[84,630,1120,25]}
+{"kind":"chart","id":"ch/p83y1472","slide":2,"name":"Chart","chartType":"scatter","bbox":[76,219,745,196]}
+{"kind":"chart","id":"ch/25cz6p8b","slide":2,"name":"Chart","chartType":"scatter","bbox":[76,458,745,173]}
+{"kind":"notes","id":"nt/hwbqtkby","slide":2,"text":".codex-tmp/pps-capture-2h-dac518600/pps-20261106-160927.csv\n.codex-tmp/pps-capture-2h-dac518600/pps-20261106-160927-analysis/pps-summary.json\n7201样本，seq112..7312。使用err_ticks/280换算μs，不使用截断的err_ns。总跨度7200个PPS间隔，主机时间7200.02991秒。图线每30个样本取一点，共241点，保留端点；所有统计为全量样本。未将线性拟合频偏外推作为可保证的保持时长。"}
+{"kind":"slide","id":"sl/ofy9wn61","slide":3,"title":"紫金山项目验收：速度感知链路","textShapes":14}
+{"kind":"textbox","id":"sh/k3m1g7yp","slide":3,"name":"s4-shape-1","text":"紫金山项目验收：速度感知链路","textPreview":"紫金山项目验收：速度感知链路","textChars":14,"textLines":1,"bbox":[80,48,1120,53]}
+{"kind":"shape","id":"sh/cza94vmx","slide":3,"name":"直接连接符 1","bbox":[70,112,1140,0]}
+{"kind":"shape","id":"sh/d0jax03i","slide":3,"name":"直接连接符 2","bbox":[70,655,1140,0]}
+{"kind":"textbox","id":"sh/298ryl4v","slide":3,"name":"s4-shape-2","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1165,684,40,24]}
+{"kind":"textbox","id":"sh/3ah8rqlg","slide":3,"name":"s4-shape-3","text":"顶部“最近 1 秒”读数：跟踪同一目标的距离变化率","textPreview":"顶部“最近 1 秒”读数：跟踪同一目标的距离变化率","textChars":25,"textLines":1,"bbox":[84,132,1116,58]}
+{"kind":"shape","id":"sh/obq90bml","slide":3,"name":"s4-shape-4","bbox":[70,226,188,142]}
+{"kind":"textbox","id":"sh/pcjqtg36","slide":3,"name":"s4-shape-5","text":"原始功率图","textPreview":"原始功率图","textChars":5,"textLines":1,"bbox":[82,240,164,35]}
+{"kind":"textbox","id":"sh/m5cra54z","slide":3,"name":"s4-shape-6","text":"raw[beam, range]\n有效波束与距离门","textPreview":"raw[beam, range] | 有效波束与距离门","textChars":25,"textLines":2,"bbox":[82,280,164,80]}
+{"kind":"shape","id":"sh/n6ls3alk","slide":3,"name":"s4-shape-7","bbox":[308,226,188,142]}
+{"kind":"textbox","id":"sh/n2l4fq98","slide":3,"name":"s4-shape-8","text":"谱峰候选","textPreview":"谱峰候选","textChars":4,"textLines":1,"bbox":[320,240,164,35]}
+{"kind":"textbox","id":"sh/m1c3mlsn","slide":3,"name":"s4-shape-9","text":"局部极大值与插值\n最多 16 个候选","textPreview":"局部极大值与插值 | 最多 16 个候选","textChars":18,"textLines":2,"bbox":[320,280,164,80]}
+{"kind":"shape","id":"sh/943mhgre","slide":3,"name":"s4-shape-10","bbox":[546,226,188,142]}
+{"kind":"textbox","id":"sh/83ulovat","slide":3,"name":"s4-shape-11","text":"单目标关联","textPreview":"单目标关联","textChars":5,"textLines":1,"bbox":[558,240,164,35]}
+{"kind":"textbox","id":"sh/v6l4jq94","slide":3,"name":"s4-shape-12","text":"距离预测与角度门\n保留同一轨迹","textPreview":"距离预测与角度门 | 保留同一轨迹","textChars":15,"textLines":2,"bbox":[558,280,164,80]}
+{"kind":"shape","id":"sh/a5c3ql8z","slide":3,"name":"s4-shape-13","bbox":[784,226,188,142]}
+{"kind":"textbox","id":"sh/x8nml0ra","slide":3,"name":"s4-shape-14","text":"1 秒距离窗","textPreview":"1 秒距离窗","textChars":6,"textLines":1,"bbox":[796,240,164,35]}
+{"kind":"textbox","id":"sh/w7ulsvqp","slide":3,"name":"s4-shape-15","text":"设备时间戳配对\n逐差按时长加权","textPreview":"设备时间戳配对 | 逐差按时长加权","textChars":15,"textLines":2,"bbox":[796,280,164,80]}
+{"kind":"shape","id":"sh/ja54na9g","slide":3,"name":"s4-shape-16","bbox":[1022,226,188,142]}
+{"kind":"textbox","id":"sh/i9w3u58v","slide":3,"name":"s4-shape-17","text":"界面速度","textPreview":"界面速度","textChars":4,"textLines":1,"bbox":[1034,240,164,35]}
+{"kind":"textbox","id":"sh/e10f2twf","slide":3,"name":"s4-shape-18","text":"1 秒平均径向速度\n保留正负号方向","textPreview":"1 秒平均径向速度 | 保留正负号方向","textChars":17,"textLines":2,"bbox":[1034,280,164,80]}
+{"kind":"shape","id":"sh/a10b6p03","slide":3,"name":"直接箭头连接符 50","bbox":[258,297,50,0]}
+{"kind":"shape","id":"sh/xoruhkje","slide":3,"name":"直接箭头连接符 51","bbox":[496,297,50,0]}
+{"kind":"shape","id":"sh/w3it8zit","slide":3,"name":"直接箭头连接符 52","bbox":[734,297,50,0]}
+{"kind":"shape","id":"sh/nypcba1c","slide":3,"name":"直接箭头连接符 53","bbox":[972,297,50,0]}
+{"kind":"textbox","id":"sh/4nuhs7uh","slide":3,"name":"文本框 39","text":"v_(显示) = (∑ᵢ (∆𝑅ᵢ)⁄(∆tᵢ)∆tᵢ)⁄(∑ᵢ ∆tᵢ) = (𝑅t − 𝑅_(插值)t −1s)⁄(1 s)","textPreview":"v_(显示) = (∑ᵢ (∆𝑅ᵢ)⁄(∆tᵢ)∆tᵢ)⁄(∑ᵢ ∆tᵢ) = (𝑅t − 𝑅_(插值)t −1s)⁄(1 s)","textChars":67,"textLines":1,"bbox":[266.06,439,640,94.95]}
+{"kind":"notes","id":"nt/ofy9wn61","slide":3,"text":"界面调用：/home/ubuntu/mmWaveX410-hw-20261109/scan64/frontend-20261111-hN9OJn/scripts/mmwave_recognition_gui.py:151–181 refresh_peak()。扫描模式调用 owner.tracked_scan_readout()，最终显示 peak['range_velocity_m_s']，而非 Doppler 的 velocity_m_s。\n入口：/home/ubuntu/mmWaveX410-hw-20261109/scan64/frontend-20261111-hN9OJn/scripts/plot_mmwave_fast.py:1307–1313，传入 self.raw 而不是显示平滑后的 self.averaged，超过 0.5 秒无新到达数据则复位。\n候选与关联：/home/ubuntu/mmWaveX410-hw-20261109/scan64/frontend-20261111-hN9OJn/scripts/mmwave_scan_tracking.py:19–72、mmwave_range_tracking.py:40–132。固定模式顶部也走 RangeVelocityTracker，只是候选来自固定角度 RD 数据。\n\n源码核对：2026-11-27，经 SSH 只读检查 10.201.97.159。主要依据为部署目录中的 Python 源文件。源码工作树 /home/ubuntu/openisac-mmwave-mr 为 bc5d9a2，含未提交修改。部署与工作树的两个 tracking 文件 SHA-256 一致。检查时未发现 mmwave_scan 或 plot_mmwave_fast 进程，配置数值代表保存配置，不能据此认定实时运行状态。"}
+{"kind":"slide","id":"sl/jyx0ra1s","slide":4,"title":"紫金山项目验收","textShapes":2}
+{"kind":"textbox","id":"sh/w72947yt","slide":4,"name":"标题 1","placeholder":"title","text":"紫金山项目验收","textPreview":"紫金山项目验收","textChars":7,"textLines":1,"bbox":[0,0,0,0]}
+{"kind":"textbox","id":"sh/1cj2d8b6","slide":4,"name":"灯片编号占位符 4","placeholder":"slideNumber","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[0,0,0,0]}
+{"kind":"image","id":"im/694nal0r","slide":4,"name":"图片 4","bbox":[42.35,137.96,364.92,486.76]}
+{"kind":"image","id":"im/tcvm5gji","slide":4,"name":"图片 14","bbox":[417.15,137.96,839.57,486.76]}
+{"kind":"notes","id":"nt/jyx0ra1s","slide":4,"text":".codex-tmp/pps-capture-2h-dac518600/pps-20261106-160927.csv\n.codex-tmp/pps-capture-2h-dac518600/pps-20261106-160927-analysis/pps-summary.json\n7201样本，seq112..7312。使用err_ticks/280换算μs，不使用截断的err_ns。总跨度7200个PPS间隔，主机时间7200.02991秒。图线每30个样本取一点，共241点，保留端点；所有统计为全量样本。未将线性拟合频偏外推作为可保证的保持时长。"}
+{"kind":"slide","id":"sl/bzlsn7","slide":5,"title":"径向运动与平面运动","textShapes":19}
+{"kind":"textbox","id":"sh/8769wvul","slide":5,"text":"径向运动与平面运动","textPreview":"径向运动与平面运动","textChars":9,"textLines":1,"bbox":[80,48,1120,53]}
+{"kind":"shape","id":"sh/76d83qt0","slide":5,"bbox":[70,112,1140,0]}
+{"kind":"shape","id":"sh/654rulcf","slide":5,"bbox":[70,655,1140,0]}
+{"kind":"textbox","id":"sh/hwfa90b2","slide":5,"text":"同时跟踪目标的距离与方位角，补充横向运动信息","textPreview":"同时跟踪目标的距离与方位角，补充横向运动信息","textChars":22,"textLines":1,"bbox":[84,136,1110,54]}
+{"kind":"textbox","id":"sh/gb690fux","slide":5,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1165,684,40,24]}
+{"kind":"textbox","id":"sh/vaxs7atc","slide":5,"text":"径向靠近","textPreview":"径向靠近","textChars":4,"textLines":1,"bbox":[105,218,290,40]}
+{"kind":"shape","id":"sh/u9ory5cr","slide":5,"bbox":[241,445,18,18]}
+{"kind":"textbox","id":"sh/x0vqxgby","slide":5,"text":"基站","textPreview":"基站","textChars":2,"textLines":1,"bbox":[202,472,96,32]}
+{"kind":"textbox","id":"sh/wfm9obud","slide":5,"text":"斜向移动","textPreview":"斜向移动","textChars":4,"textLines":1,"bbox":[495,218,290,40]}
+{"kind":"shape","id":"sh/y9cnihg7","slide":5,"bbox":[631,445,18,18]}
+{"kind":"textbox","id":"sh/zalobmxs","slide":5,"text":"基站","textPreview":"基站","textChars":2,"textLines":1,"bbox":[592,472,96,32]}
+{"kind":"textbox","id":"sh/0bu5kryd","slide":5,"text":"绕站圆弧","textPreview":"绕站圆弧","textChars":4,"textLines":1,"bbox":[885,218,290,40]}
+{"kind":"shape","id":"sh/lc36dwfy","slide":5,"bbox":[1021,445,18,18]}
+{"kind":"textbox","id":"sh/mdcnm1gj","slide":5,"text":"基站","textPreview":"基站","textChars":2,"textLines":1,"bbox":[982,472,96,32]}
+{"kind":"shape","id":"sh/ne5of6x4","slide":5,"bbox":[167,371,166,0]}
+{"kind":"shape","id":"sh/8fe5oryp","slide":5,"bbox":[243,277,14,14]}
+{"kind":"shape","id":"sh/9gn6hwfu","slide":5,"bbox":[249.95,295.95,0.1,0.1]}
+{"kind":"shape","id":"sh/ahw7q1gf","slide":5,"bbox":[249.95,392.95,0.1,0.1]}
+{"kind":"shape","id":"sh/vi5oj6x0","slide":5,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/76p476d8","slide":5,"bbox":[243,400,14,14]}
+{"kind":"textbox","id":"sh/6lgne1cn","slide":5,"text":"距离缩短","textPreview":"距离缩短","textChars":4,"textLines":1,"bbox":[290,326,130,34]}
+{"kind":"shape","id":"sh/t87m9gve","slide":5,"bbox":[515.38,397.5,150.23,0]}
+{"kind":"shape","id":"sh/s7y5gbut","slide":5,"bbox":[584.54,367,191.93,0]}
+{"kind":"shape","id":"sh/ji5436dw","slide":5,"bbox":[534,334,14,14]}
+{"kind":"shape","id":"sh/ihwna1cr","slide":5,"bbox":[552.95,336.95,0.1,0.1]}
+{"kind":"shape","id":"sh/5knm5wv2","slide":5,"bbox":[706.95,283.95,0.1,0.1]}
+{"kind":"shape","id":"sh/kje5cbuh","slide":5,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/ve54zmd0","slide":5,"bbox":[714,273,14,14]}
+{"kind":"textbox","id":"sh/adcn6hcf","slide":5,"text":"距离、角度都变化","textPreview":"距离、角度都变化","textChars":8,"textLines":1,"bbox":[540,388,230,32]}
+{"kind":"shape","id":"sh/0ja10nad","slide":5,"bbox":[896.24,367.52,10.46,0]}
+{"kind":"shape","id":"sh/lkj29sby","slide":5,"bbox":[902.37,359.05,10.46,0]}
+{"kind":"shape","id":"sh/yhsjyds7","slide":5,"bbox":[909.05,351.02,10.46,0]}
+{"kind":"shape","id":"sh/zi1k7its","slide":5,"bbox":[916.26,343.45,10.46,0]}
+{"kind":"shape","id":"sh/8nul47a9","slide":5,"bbox":[923.96,336.38,10.46,0]}
+{"kind":"shape","id":"sh/9o32dcbu","slide":5,"bbox":[932.12,329.85,10.46,0]}
+{"kind":"shape","id":"sh/mlsj2xsj","slide":5,"bbox":[940.7,323.88,10.46,0]}
+{"kind":"shape","id":"sh/nmlkb2to","slide":5,"bbox":[949.67,318.51,10.46,0]}
+{"kind":"shape","id":"sh/4rq1s3u5","slide":5,"bbox":[958.98,313.75,10.46,0]}
+{"kind":"shape","id":"sh/psz218bq","slide":5,"bbox":[968.58,309.64,10.46,0]}
+{"kind":"shape","id":"sh/hkv2xsf6","slide":5,"bbox":[978.45,306.18,10.46,0]}
+{"kind":"shape","id":"sh/gjmlo7yl","slide":5,"bbox":[988.52,303.39,10.46,0]}
+{"kind":"shape","id":"sh/vydkv2x0","slide":5,"bbox":[998.76,301.29,10.46,0]}
+{"kind":"shape","id":"sh/ux43mxgf","slide":5,"bbox":[1009.12,299.88,10.46,0]}
+{"kind":"shape","id":"sh/twv2tsfa","slide":5,"bbox":[1019.54,299.18,10.46,0]}
+{"kind":"shape","id":"sh/8v2lknyp","slide":5,"bbox":[1030,299.18,10.46,0]}
+{"kind":"shape","id":"sh/7utkrix4","slide":5,"bbox":[1040.43,299.88,10.46,0]}
+{"kind":"shape","id":"sh/6tkjidgj","slide":5,"bbox":[1050.78,301.29,10.46,0]}
+{"kind":"shape","id":"sh/lsb2p8fy","slide":5,"bbox":[1061.02,303.39,10.46,0]}
+{"kind":"shape","id":"sh/kr21gnyd","slide":5,"bbox":[1071.1,306.18,10.46,0]}
+{"kind":"shape","id":"sh/qlgrapsz","slide":5,"bbox":[1080.96,309.64,10.46,0]}
+{"kind":"shape","id":"sh/bmp83u9k","slide":5,"bbox":[1090.57,313.75,10.46,0]}
+{"kind":"shape","id":"sh/cny9czq5","slide":5,"bbox":[1099.87,318.51,10.46,0]}
+{"kind":"shape","id":"sh/do7q54rq","slide":5,"bbox":[1108.84,323.88,10.46,0]}
+{"kind":"shape","id":"sh/2xwr65s3","slide":5,"bbox":[1117.42,329.85,10.46,0]}
+{"kind":"shape","id":"sh/3y58za9o","slide":5,"bbox":[1125.58,336.38,10.46,0]}
+{"kind":"shape","id":"sh/oje98fa9","slide":5,"bbox":[1133.29,343.45,10.46,0]}
+{"kind":"shape","id":"sh/pk7q1kre","slide":5,"bbox":[1140.49,351.02,10.46,0]}
+{"kind":"shape","id":"sh/etw725sr","slide":5,"bbox":[1147.18,359.05,10.46,0]}
+{"kind":"shape","id":"sh/fu58va9c","slide":5,"bbox":[1153.3,367.52,10.46,0]}
+{"kind":"shape","id":"sh/jy1o36p4","slide":5,"bbox":[886.78,412.93,155,0]}
+{"kind":"shape","id":"sh/ixsna18j","slide":5,"bbox":[1018.22,412.93,155,0]}
+{"kind":"shape","id":"sh/50j65g7a","slide":5,"bbox":[891.55,364.86,14,14]}
+{"kind":"shape","id":"sh/4za5cbqp","slide":5,"bbox":[1154.45,364.86,14,14]}
+{"kind":"shape","id":"sh/r2lo76pg","slide":5,"bbox":[1105.95,318.95,0.1,0.1]}
+{"kind":"shape","id":"sh/61cne18v","slide":5,"bbox":[1148.95,365.95,0.1,0.1]}
+{"kind":"shape","id":"sh/t4369g76","slide":5,"bbox":[0,0,0,0]}
+{"kind":"textbox","id":"sh/s3u5gbq1","slide":5,"text":"距离近似不变","textPreview":"距离近似不变","textChars":6,"textLines":1,"bbox":[958,393,190,32]}
+{"kind":"textbox","id":"sh/76h4vmpw","slide":5,"text":"径向速度可描述运动","textPreview":"径向速度可描述运动","textChars":9,"textLines":1,"bbox":[80,532,340,34]}
+{"kind":"textbox","id":"sh/m58n2h8r","slide":5,"text":"径向分量绝对值即总速率","textPreview":"径向分量绝对值即总速率","textChars":11,"textLines":1,"bbox":[80,573,340,32]}
+{"kind":"textbox","id":"sh/cb6lwn69","slide":5,"text":"径向只包含部分运动","textPreview":"径向只包含部分运动","textChars":9,"textLines":1,"bbox":[470,532,340,34]}
+{"kind":"textbox","id":"sh/xcf25snu","slide":5,"text":"需同时估计横向速度","textPreview":"需同时估计横向速度","textChars":9,"textLines":1,"bbox":[470,573,340,32]}
+{"kind":"textbox","id":"sh/q943udo3","slide":5,"text":"旧读数可能接近 0","textPreview":"旧读数可能接近 0","textChars":9,"textLines":1,"bbox":[860,532,340,34]}
+{"kind":"textbox","id":"sh/baxk3i5o","slide":5,"text":"新算法可得到非零总速率","textPreview":"新算法可得到非零总速率","textChars":11,"textLines":1,"bbox":[860,573,340,32]}
+{"kind":"textbox","id":"sh/o7mls36d","slide":5,"text":"运动几何示意。估计范围为观测平面，前提是持续关联同一目标","textPreview":"运动几何示意。估计范围为观测平面，前提是持续关联同一目标","textChars":28,"textLines":1,"bbox":[84,622,1110,25]}
+{"kind":"notes","id":"nt/bzlsn7","slide":5,"text":"原算法显示[R(t)-Rinterp(t-1s)]/1s，等于最近一秒平均径向速度，正号远离。新算法使用连续同一目标的R和theta得到XY平面轨迹，再拟合求导。斜向轨迹的总速率可大于径向分量。围绕基站等半径运动时，距离导数为0而切向速度非零。只有一个方位角时输出观测平面内速度，不是完整三维速度。\n\n依据：上一版26.12.5_二维速度算法扩展.pptx中已核对的theta_velocity源代码说明与合成数据结果。新增算法保持独立，尚未接入采集、目标关联或GUI。原界面继续使用最近1秒平均径向速度。图中的路径及拟合点为算法示意，非实测。"}
+{"kind":"slide","id":"sl/gse7nq","slide":6,"title":"二维测速的基本流程","textShapes":20}
+{"kind":"textbox","id":"sh/jypkneho","slide":6,"text":"二维测速的基本流程","textPreview":"二维测速的基本流程","textChars":9,"textLines":1,"bbox":[80,48,1120,53]}
+{"kind":"shape","id":"sh/kzilgjit","slide":6,"bbox":[70,112,1140,0]}
+{"kind":"shape","id":"sh/50r2p4ze","slide":6,"bbox":[70,655,1140,0]}
+{"kind":"textbox","id":"sh/atgjap0r","slide":6,"text":"每次观测包含测量时刻、距离和角度，轨迹拟合后输出平面速度","textPreview":"每次观测包含测量时刻、距离和角度，轨迹拟合后输出平面速度","textChars":28,"textLines":1,"bbox":[84,136,1110,54]}
+{"kind":"textbox","id":"sh/vupkjuhc","slide":6,"text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[1165,684,40,24]}
+{"kind":"shape","id":"sh/wvy1czix","slide":6,"bbox":[84,216,242,116]}
+{"kind":"textbox","id":"sh/xw72l4zi","slide":6,"text":"连续观测","textPreview":"连续观测","textChars":4,"textLines":1,"bbox":[96,231,218,36]}
+{"kind":"textbox","id":"sh/ep03mt0b","slide":6,"text":"同一目标的 t、R、θ","textPreview":"同一目标的 t、R、θ","textChars":11,"textLines":1,"bbox":[96,284,218,34]}
+{"kind":"shape","id":"sh/fqtkvyhg","slide":6,"bbox":[372,216,242,116]}
+{"kind":"textbox","id":"sh/v2h8j6dw","slide":6,"text":"还原位置","textPreview":"还原位置","textChars":4,"textLines":1,"bbox":[384,231,218,36]}
+{"kind":"textbox","id":"sh/a18rq1cb","slide":6,"text":"把极坐标变为平面点","textPreview":"把极坐标变为平面点","textChars":9,"textLines":1,"bbox":[384,284,218,34]}
+{"kind":"shape","id":"sh/x4jqlgbm","slide":6,"bbox":[660,216,242,116]}
+{"kind":"textbox","id":"sh/w3a9sbu1","slide":6,"text":"拟合轨迹","textPreview":"拟合轨迹","textChars":4,"textLines":1,"bbox":[672,231,218,36]}
+{"kind":"textbox","id":"sh/j618nqts","slide":6,"text":"平滑噪声，减弱异常点","textPreview":"平滑噪声，减弱异常点","textChars":10,"textLines":1,"bbox":[672,284,218,34]}
+{"kind":"shape","id":"sh/i5srulc7","slide":6,"bbox":[948,216,242,116]}
+{"kind":"textbox","id":"sh/5sjapgby","slide":6,"text":"输出速度","textPreview":"输出速度","textChars":4,"textLines":1,"bbox":[960,231,218,36]}
+{"kind":"textbox","id":"sh/k7a9wvud","slide":6,"text":"当前方向与总速率","textPreview":"当前方向与总速率","textChars":8,"textLines":1,"bbox":[960,284,218,34]}
+{"kind":"shape","id":"sh/ru1srqto","slide":6,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/6tsrylcj","slide":6,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/2pwbqpwr","slide":6,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/3q5cjudw","slide":6,"bbox":[152.95,561.95,0.1,0.1]}
+{"kind":"shape","id":"sh/oretszeh","slide":6,"bbox":[504.95,561.95,0.1,0.1]}
+{"kind":"shape","id":"sh/psnul4v2","slide":6,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/e1cbmpwf","slide":6,"bbox":[152.95,561.95,0.1,0.1]}
+{"kind":"shape","id":"sh/fmlcfud0","slide":6,"bbox":[152.95,375.95,0.1,0.1]}
+{"kind":"shape","id":"sh/gnetofel","slide":6,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/1onuhkv6","slide":6,"bbox":[133.19,492.5,263.62,0]}
+{"kind":"shape","id":"sh/yxgvy9wj","slide":6,"bbox":[307.5,492.5,139,0]}
+{"kind":"shape","id":"sh/zipcred4","slide":6,"bbox":[153,423,224,0]}
+{"kind":"shape","id":"sh/9ob6dcji","slide":6,"bbox":[370,416,14,14]}
+{"kind":"textbox","id":"sh/8n25472d","slide":6,"text":"R","textPreview":"R","textChars":1,"textLines":1,"bbox":[245,478,60,35]}
+{"kind":"textbox","id":"sh/72tob21s","slide":6,"text":"θ","textPreview":"θ","textChars":1,"textLines":1,"bbox":[169,482,50,35]}
+{"kind":"textbox","id":"sh/m1kn2xk7","slide":6,"text":"目标位置","textPreview":"目标位置","textChars":4,"textLines":1,"bbox":[397,393,160,32]}
+{"kind":"textbox","id":"sh/l0b69sjm","slide":6,"text":"x（右）","textPreview":"x（右）","textChars":4,"textLines":1,"bbox":[467,570,110,30]}
+{"kind":"textbox","id":"sh/kz250n21","slide":6,"text":"y（前）","textPreview":"y（前）","textChars":4,"textLines":1,"bbox":[110,352,110,30]}
+{"kind":"textbox","id":"sh/zy9o72lg","slide":6,"text":"x = R sin θ，y = R cos θ","textPreview":"x = R sin θ，y = R cos θ","textChars":23,"textLines":1,"bbox":[660,390,535,48]}
+{"kind":"textbox","id":"sh/yx0nyxkv","slide":6,"text":"按实际测量时刻连接各位置点\n角度排序不改变原始波束采样时刻","textPreview":"按实际测量时刻连接各位置点 | 角度排序不改变原始波束采样时刻","textChars":29,"textLines":2,"bbox":[660,460,535,79]}
+{"kind":"textbox","id":"sh/5wv6lwjq","slide":6,"text":"默认观察最近 1 秒内的轨迹","textPreview":"默认观察最近 1 秒内的轨迹","textChars":14,"textLines":1,"bbox":[660,564,535,35]}
+{"kind":"textbox","id":"sh/4vmpcr25","slide":6,"text":"adapters.py：测量时刻与输入转换    estimator.py：位置转换和滑窗估计","textPreview":"adapters.py：测量时刻与输入转换    estimator.py：位置转换和滑窗估计","textChars":47,"textLines":1,"bbox":[84,622,1110,25]}
+{"kind":"notes","id":"nt/gse7nq","slide":6,"text":"输入为PolarObservation(timestamp_s,range_m,angle_deg,track_id,context_id)。设备时间采用峰的measurement_time_s，或原始beam驻留中点。坐标约定x向右y向前theta从+y朝+x为正，输入度内部转换为弧度。新算法不做找峰或目标关联。默认保留最近1s、至少7个点且跨度≥0.6s。拟合为带协方差白化的Cauchy IRLS二次曲线，导数在最后一个观测处求值。\n\n依据：上一版26.12.5_二维速度算法扩展.pptx中已核对的theta_velocity源代码说明与合成数据结果。新增算法保持独立，尚未接入采集、目标关联或GUI。原界面继续使用最近1秒平均径向速度。图中的路径及拟合点为算法示意，非实测。"}
+{"kind":"slide","id":"sl/e3ehec","slide":7,"title":"轨迹拟合与当前速度","textShapes":13}
+{"kind":"textbox","id":"sh/tkr2xwra","slide":7,"text":"轨迹拟合与当前速度","textPreview":"轨迹拟合与当前速度","textChars":9,"textLines":1,"bbox":[80,48,1120,53]}
+{"kind":"shape","id":"sh/6xgjmh8j","slide":7,"bbox":[70,112,1140,0]}
+{"kind":"shape","id":"sh/7ypkvm94","slide":7,"bbox":[70,655,1140,0]}
+{"kind":"textbox","id":"sh/gnilsbq1","slide":7,"text":"用一段连续观测估计轨迹趋势，在最新位置取运动方向与速度","textPreview":"用一段连续观测估计轨迹趋势，在最新位置取运动方向与速度","textChars":27,"textLines":1,"bbox":[84,136,1110,54]}
+{"kind":"textbox","id":"sh/hor21wr6","slide":7,"text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[1165,684,40,24]}
+{"kind":"shape","id":"sh/ul03q18v","slide":7,"bbox":[109.95,534.95,0.1,0.1]}
+{"kind":"shape","id":"sh/fm9kz69g","slide":7,"bbox":[659.95,534.95,0.1,0.1]}
+{"kind":"shape","id":"sh/4rilwbqx","slide":7,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/psb25gri","slide":7,"bbox":[109.95,534.95,0.1,0.1]}
+{"kind":"shape","id":"sh/9kfq9kjy","slide":7,"bbox":[109.95,217.95,0.1,0.1]}
+{"kind":"shape","id":"sh/8j69gz2d","slide":7,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/7ix87u1s","slide":7,"bbox":[144.98,478.52,9.93,0]}
+{"kind":"shape","id":"sh/mhorepk7","slide":7,"bbox":[154.85,477.47,9.95,0]}
+{"kind":"shape","id":"sh/hozqd4ju","slide":7,"bbox":[164.73,476.27,9.97,0]}
+{"kind":"shape","id":"sh/wnq9kz29","slide":7,"bbox":[174.61,474.92,9.99,0]}
+{"kind":"shape","id":"sh/vmh8bu14","slide":7,"bbox":[184.48,473.4,10.01,0]}
+{"kind":"shape","id":"sh/uloripkj","slide":7,"bbox":[194.35,471.73,10.04,0]}
+{"kind":"shape","id":"sh/xsvq10jq","slide":7,"bbox":[204.23,469.9,10.07,0]}
+{"kind":"shape","id":"sh/crmp8f25","slide":7,"bbox":[214.1,467.92,10.1,0]}
+{"kind":"shape","id":"sh/obq9ofa1","slide":7,"bbox":[223.97,465.77,10.13,0]}
+{"kind":"shape","id":"sh/pwzqxkrm","slide":7,"bbox":[233.84,463.47,10.17,0]}
+{"kind":"shape","id":"sh/298rm5sv","slide":7,"bbox":[243.7,461.02,10.21,0]}
+{"kind":"shape","id":"sh/3ah8va9g","slide":7,"bbox":[253.57,458.4,10.25,0]}
+{"kind":"shape","id":"sh/czq9sfax","slide":7,"bbox":[263.44,455.63,10.29,0]}
+{"kind":"shape","id":"sh/d0jq1kri","slide":7,"bbox":[273.3,452.71,10.33,0]}
+{"kind":"shape","id":"sh/qx8rq5s7","slide":7,"bbox":[283.16,449.62,10.38,0]}
+{"kind":"shape","id":"sh/byh8za9s","slide":7,"bbox":[293.02,446.38,10.43,0]}
+{"kind":"shape","id":"sh/03a9wza9","slide":7,"bbox":[302.88,442.98,10.48,0]}
+{"kind":"shape","id":"sh/l4ja54ru","slide":7,"bbox":[312.74,439.42,10.53,0]}
+{"kind":"shape","id":"sh/vylcvytw","slide":7,"bbox":[322.6,435.71,10.59,0]}
+{"kind":"shape","id":"sh/axcbmtcb","slide":7,"bbox":[332.46,431.84,10.65,0]}
+{"kind":"shape","id":"sh/x0nux8b2","slide":7,"bbox":[342.32,427.82,10.7,0]}
+{"kind":"shape","id":"sh/wzeto3uh","slide":7,"bbox":[352.17,423.63,10.77,0]}
+{"kind":"shape","id":"sh/nulcret0","slide":7,"bbox":[362.03,419.29,10.83,0]}
+{"kind":"shape","id":"sh/mtcbi9cf","slide":7,"bbox":[371.88,414.79,10.89,0]}
+{"kind":"shape","id":"sh/9w3utobq","slide":7,"bbox":[381.74,410.14,10.96,0]}
+{"kind":"shape","id":"sh/8vutkju5","slide":7,"bbox":[391.59,405.33,11.03,0]}
+{"kind":"shape","id":"sh/7q5c3it4","slide":7,"bbox":[401.44,400.36,11.1,0]}
+{"kind":"shape","id":"sh/6pwbudcj","slide":7,"bbox":[411.29,395.23,11.17,0]}
+{"kind":"shape","id":"sh/edcfix8n","slide":7,"bbox":[421.14,389.95,11.25,0]}
+{"kind":"shape","id":"sh/fy5gr2p8","slide":7,"bbox":[430.99,384.51,11.32,0]}
+{"kind":"shape","id":"sh/0zexk7qt","slide":7,"bbox":[440.83,378.91,11.4,0]}
+{"kind":"shape","id":"sh/10nytc7e","slide":7,"bbox":[450.68,373.16,11.48,0]}
+{"kind":"shape","id":"sh/69cfex8r","slide":7,"bbox":[460.53,367.24,11.56,0]}
+{"kind":"shape","id":"sh/ralwn29c","slide":7,"bbox":[470.37,361.18,11.64,0]}
+{"kind":"shape","id":"sh/sbuxg7qx","slide":7,"bbox":[480.22,354.95,11.73,0]}
+{"kind":"shape","id":"sh/dc3ypcr2","slide":7,"bbox":[490.06,348.57,11.81,0]}
+{"kind":"shape","id":"sh/a5gfqh8v","slide":7,"bbox":[499.9,342.03,11.9,0]}
+{"kind":"shape","id":"sh/b6pgzmpg","slide":7,"bbox":[509.75,335.33,11.98,0]}
+{"kind":"shape","id":"sh/l0rip0ri","slide":7,"bbox":[519.59,328.48,12.07,0]}
+{"kind":"shape","id":"sh/kzi1wvad","slide":7,"bbox":[529.43,321.47,12.17,0]}
+{"kind":"shape","id":"sh/zy90nq9s","slide":7,"bbox":[539.27,314.3,12.26,0]}
+{"kind":"shape","id":"sh/yx0zuls7","slide":7,"bbox":[549.11,306.98,12.35,0]}
+{"kind":"shape","id":"sh/xw7ilgrm","slide":7,"bbox":[558.95,299.5,12.45,0]}
+{"kind":"shape","id":"sh/cvyhsba1","slide":7,"bbox":[568.79,291.86,12.54,0]}
+{"kind":"shape","id":"sh/bup0j6tg","slide":7,"bbox":[140,481,10,10]}
+{"kind":"shape","id":"sh/atgzq1sv","slide":7,"bbox":[188.33,458.79,10,10]}
+{"kind":"shape","id":"sh/hsbixkrq","slide":7,"bbox":[236.67,462.83,10,10]}
+{"kind":"shape","id":"sh/wr214fa5","slide":7,"bbox":[285,440.11,10,10]}
+{"kind":"shape","id":"sh/g7utg3mt","slide":7,"bbox":[333.33,434.64,10,10]}
+{"kind":"shape","id":"sh/183u983e","slide":7,"bbox":[381.67,398.42,10,10]}
+{"kind":"shape","id":"sh/elcbed4n","slide":7,"bbox":[430,389.44,10,10]}
+{"kind":"shape","id":"sh/f6lc7il8","slide":7,"bbox":[478.33,346.72,10,10]}
+{"kind":"shape","id":"sh/sjatc3mh","slide":7,"bbox":[526.67,325.23,10,10]}
+{"kind":"shape","id":"sh/tkju5832","slide":7,"bbox":[575,280,10,10]}
+{"kind":"shape","id":"sh/6hsbat4r","slide":7,"bbox":[353,258,14,14]}
+{"kind":"shape","id":"sh/ri1c3ylc","slide":7,"bbox":[305.5,328.5,109,0]}
+{"kind":"textbox","id":"sh/4fat8jml","slide":7,"text":"偶发跳点：降低权重","textPreview":"偶发跳点：降低权重","textChars":9,"textLines":1,"bbox":[215,218,360,35]}
+{"kind":"shape","id":"sh/5gja1o36","slide":7,"bbox":[579.95,287.95,0.1,0.1]}
+{"kind":"shape","id":"sh/7ahcreps","slide":7,"bbox":[644.95,236.95,0.1,0.1]}
+{"kind":"shape","id":"sh/m98vito7","slide":7,"bbox":[0,0,0,0]}
+{"kind":"textbox","id":"sh/9czuto7y","slide":7,"text":"当前运动方向","textPreview":"当前运动方向","textChars":6,"textLines":1,"bbox":[428,196,240,34]}
+{"kind":"textbox","id":"sh/8bqdkj6d","slide":7,"text":"连续位置观测","textPreview":"连续位置观测","textChars":6,"textLines":1,"bbox":[140,552,220,32]}
+{"kind":"textbox","id":"sh/ve1cvyp4","slide":7,"text":"平滑拟合轨迹","textPreview":"平滑拟合轨迹","textChars":6,"textLines":1,"bbox":[396,552,242,32]}
+{"kind":"textbox","id":"sh/ud8vmtoj","slide":7,"text":"速度大小","textPreview":"速度大小","textChars":4,"textLines":1,"bbox":[729,223,457,37]}
+{"kind":"textbox","id":"sh/hgjux8nu","slide":7,"text":"v = √(vx² + vy²)","textPreview":"v = √(vx² + vy²)","textChars":16,"textLines":1,"bbox":[729,282,457,50]}
+{"kind":"textbox","id":"sh/wfado36p","slide":7,"text":"vx、vy 是曲线末端的速度分量","textPreview":"vx、vy 是曲线末端的速度分量","textChars":16,"textLines":1,"bbox":[729,346,457,36]}
+{"kind":"textbox","id":"sh/ji1czy50","slide":7,"text":"至少 7 个点，覆盖至少 0.6 秒\n切换目标或数据中断后重新积累\n拟合质量不足时暂不输出速度","textPreview":"至少 7 个点，覆盖至少 0.6 秒 | 切换目标或数据中断后重新积累 | 拟合质量不足时暂不输出速度","textChars":47,"textLines":3,"bbox":[729,422,457,116]}
+{"kind":"textbox","id":"sh/ihsvqdof","slide":7,"text":"轨迹点与曲线为示意，非实测数据","textPreview":"轨迹点与曲线为示意，非实测数据","textChars":15,"textLines":1,"bbox":[110,590,550,26]}
+{"kind":"textbox","id":"sh/qp8fexkz","slide":7,"text":"estimator.py：稳健二次拟合与末端求导。短窗口更灵敏，也更容易受噪声影响","textPreview":"estimator.py：稳健二次拟合与末端求导。短窗口更灵敏，也更容易受噪声影响","textChars":41,"textLines":1,"bbox":[84,622,1110,25]}
+{"kind":"notes","id":"nt/e3ehec","slide":7,"text":"图中点和曲线仅为解释拟合的人工示意，不是测量数据或拟合性能证据。实际算法使用极坐标噪声一阶传播的XY协方差进行Cholesky白化，保留XY相关性。Cauchy IRLS按每个二维白化残差统一降权，默认尺度2.5、最多30轮。二次曲线以最后观测时刻居中并按窗口长度缩放，一次项除以window_s得到末端导数vx,vy。大绝对时间戳不直接进入高阶项。此输出是滑窗平滑的末端导数，不是一秒均速，也不是瞬时速度真值。窗口长度存在响应和噪声权衡。\n\n依据：上一版26.12.5_二维速度算法扩展.pptx中已核对的theta_velocity源代码说明与合成数据结果。新增算法保持独立，尚未接入采集、目标关联或GUI。原界面继续使用最近1秒平均径向速度。图中的路径及拟合点为算法示意，非实测。"}
+{"kind":"slide","id":"sl/rlho5s","slide":8,"title":"仿真对照与当前进展","textShapes":7}
+{"kind":"textbox","id":"sh/jqlgby1s","slide":8,"text":"仿真对照与当前进展","textPreview":"仿真对照与当前进展","textChars":9,"textLines":1,"bbox":[80,48,1120,53]}
+{"kind":"shape","id":"sh/kruhk32d","slide":8,"bbox":[70,112,1140,0]}
+{"kind":"shape","id":"sh/ls3yd8ji","slide":8,"bbox":[70,655,1140,0]}
+{"kind":"textbox","id":"sh/6twzmd03","slide":8,"text":"距离相近的横向运动，也能在新算法中产生非零总速率","textPreview":"距离相近的横向运动，也能在新算法中产生非零总速率","textChars":24,"textLines":1,"bbox":[84,136,1110,54]}
+{"kind":"textbox","id":"sh/7u5gfi1o","slide":8,"text":"8","textPreview":"8","textChars":1,"textLines":1,"bbox":[1165,684,40,24]}
+{"kind":"textbox","id":"sh/twnyh8ju","slide":8,"text":"无噪合成数据末帧，单位 m/s。圆周真值为 5 m × 0.3 rad/s","textPreview":"无噪合成数据末帧，单位 m/s。圆周真值为 5 m × 0.3 rad/s","textChars":37,"textLines":1,"bbox":[84,483,1104,31]}
+{"kind":"textbox","id":"sh/mxsfa9kz","slide":8,"text":"含噪静止仿真仍有非零读数，需实测标定并评估误报","textPreview":"含噪静止仿真仍有非零读数，需实测标定并评估误报","textChars":23,"textLines":1,"bbox":[84,529,1104,36]}
+{"kind":"textbox","id":"sh/ny1g3e1k","slide":8,"text":"独立模块已通过 16 项测试，尚未接入实时界面","textPreview":"独立模块已通过 16 项测试，尚未接入实时界面","textChars":23,"textLines":1,"bbox":[84,577,1104,35]}
+{"kind":"textbox","id":"sh/z6xcj61g","slide":8,"text":"cli.py、test_estimator.py    合成数据验证不代表现场测速精度","textPreview":"cli.py、test_estimator.py    合成数据验证不代表现场测速精度","textChars":43,"textLines":1,"bbox":[84,622,1110,25]}
+{"kind":"table","id":"tb/98jihkb6","slide":8,"name":"","rows":4,"cols":4,"preview":"运动场景 | 真实总速率 | 旧径向读数 | 新总速率","bbox":[84,219,1104,252]}
+{"kind":"notes","id":"nt/rlho5s","slide":8,"text":"对照来自上一版已验证的cli.py demo，seed20261127，20Hz，0~4s共81点，表内为t=4s末帧、无噪合成数据。径向靠近真值0.6，新总速率0.600000，旧径向−0.600000。斜向真值0.854400，新总速率0.854400，旧径向0.177453。圆周R=5m角速度0.3rad/s真值1.5，新总速率1.513105，旧径向0。二次有限窗口的曲率近似导致圆周偏差。另一次含噪合成静止测试，假设σR=0.05m、σθ=1°，末帧总速率0.295094，反映角度噪声与求模正偏，不是现场精度。独立模块16项测试本地与服务器通过，尚未接入GUI。未来需稳定身份、context与断流过期处理，实测静止误报/真值误差。\n\n依据：上一版26.12.5_二维速度算法扩展.pptx中已核对的theta_velocity源代码说明与合成数据结果。新增算法保持独立，尚未接入采集、目标关联或GUI。原界面继续使用最近1秒平均径向速度。图中的路径及拟合点为算法示意，非实测。"}
