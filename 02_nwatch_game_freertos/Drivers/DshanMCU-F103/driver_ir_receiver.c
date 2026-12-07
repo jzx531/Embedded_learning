@@ -203,6 +203,7 @@ static int IRReceiver_IRQTimes_Parse(void)
 	{
 		m = 3 + i*2;
 		n = m+1;
+		//上升沿为n，高电平保持超过1000us为1
 		time = g_IRReceiverIRQ_Timers[n] - g_IRReceiverIRQ_Timers[m];
 		data <<= 1;
 		bits++;
