@@ -322,7 +322,7 @@ void IRReceiver_IRQ_Callback(void)
 			g_IRReceiverIRQ_Cnt = 0;
 		}
 	}
-	if (g_IRReceiverIRQ_Cnt == 68)
+	if (g_IRReceiverIRQ_Cnt == 68)//2 次（引导码） + 64 次（32位数据） + 2 次（停止位） = 68 次中断
 	{
 		IRReceiver_IRQTimes_Parse();
 		g_IRReceiverIRQ_Cnt = 0;
